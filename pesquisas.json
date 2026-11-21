@@ -1,0 +1,54 @@
+{
+  "editions": [
+    {
+      "date": "2026-11-20",
+      "title": "Do transistor ao projeto analógico",
+      "period": "16 a 20 de novembro de 2026",
+      "summary": "Um experimento de fabricação combina dois semicondutores no mesmo circuito lógico. Dois pré-prints investigam etapas do projeto analógico em simulação: escolher as dimensões dos transistores e verificar se elas funcionam em condições diferentes.",
+      "studies": [
+        {
+          "date": "2026-11-16",
+          "status": "peer-reviewed",
+          "topic": "Semicondutores e lógica CMOS",
+          "title": "CMOS com dissulfeto de molibdênio e nanotubos de carbono",
+          "authors": "Yifu Sun, Lingyu Zhang, Hao Wang e colaboradores",
+          "venue": "Nature Electronics",
+          "identifier": "10.1038/s41928-026-01737-7",
+          "url": "https://doi.org/10.1038/s41928-026-01737-7",
+          "change": "A equipe integrou transistores tipo n de dissulfeto de molibdênio bidimensional e transistores tipo p de nanotubos de carbono alinhados. Os inversores atingiram excursão de saída entre os níveis de alimentação, potência estática de pico inferior a 1 pW e atraso por estágio de 19 ps nas condições reportadas. O trabalho também demonstrou portas lógicas, um somador de 4 bits e uma célula de memória SRAM.",
+          "importance": "Em um inversor CMOS, o transistor p eleva a saída e o n a leva ao terra. Casar as magnitudes das tensões de limiar ajuda a posicionar o ponto de comutação e a obter margens de ruído equilibradas. A demonstração liga a escolha de materiais ao comportamento elétrico de circuitos completos.",
+          "limits": "As métricas caracterizam as estruturas demonstradas. Para avaliar fabricação em escala industrial, ainda seriam necessários dados de rendimento, variabilidade entre lotes, confiabilidade e integração com interconexões.",
+          "reading": "Comece pela Figura 2. Use a curva de transferência para localizar o ponto de comutação e identificar as margens de ruído. Em seguida, compare as condições de medição do atraso e leia a Figura 4 para ver como as margens mudam durante leitura e escrita da SRAM."
+        },
+        {
+          "date": "2026-11-19",
+          "status": "preprint",
+          "topic": "Dimensionamento de circuitos analógicos",
+          "title": "CRAFT usa tabelas de transistores para dimensionar circuitos",
+          "authors": "Hyunjun Park, Seungyub Han, Jason Jaesung Lee e colaboradores",
+          "venue": "arXiv",
+          "identifier": "arXiv:2611.25908v1",
+          "url": "https://arxiv.org/abs/2611.25908v1",
+          "change": "O método parte de uma topologia fixa. Um agente consulta tabelas pré-calculadas e um solucionador para estimar o ponto de operação e a resposta de pequenos sinais. A verificação final é feita no HSPICE. Os autores relatam que 20 de 20 execuções com o mesmo modelo cumpriram as especificações dos quatro circuitos testados em um processo de 28 nm.",
+          "importance": "A razão gₘ/Iᴅ descreve quanta transcondutância se obtém por corrente de polarização. Ela ajuda a ligar escolhas de corrente e geometria a requisitos como ganho e largura de banda. As tabelas permitem explorar essas relações a partir de características do transistor no processo escolhido.",
+          "limits": "Os resultados vêm de simulação em quatro circuitos de um processo comercial. A evidência de generalização depende de testes em outras topologias e tecnologias, além de verificações com parasitas extraídos do layout.",
+          "reading": "Leia as seções II e IV. Primeiro identifique quais grandezas vêm das tabelas e quais são calculadas pelo solucionador. Depois confira quais especificações são verificadas no HSPICE e quais hipóteses limitam a comparação."
+        },
+        {
+          "date": "2026-11-17",
+          "status": "preprint",
+          "topic": "Robustez em projeto analógico",
+          "title": "PVTSizing 2.0 busca dimensões robustas a variações de processo, tensão e temperatura",
+          "authors": "Zichen Kong, Minghuan Song, Xiyuan Tang e colaboradores",
+          "venue": "arXiv",
+          "identifier": "arXiv:2611.22328v1",
+          "url": "https://arxiv.org/abs/2611.22328v1",
+          "change": "Os autores propõem um otimizador que refina o dimensionamento considerando simultaneamente os extremos de processo, tensão e temperatura (PVT). Em quatro circuitos de referência, o otimizador independente concluiu 40 execuções e apresentou um tempo médio total 7,3 vezes menor que o da versão original, com número médio comparável de amostras.",
+          "importance": "Uma geometria que cumpre a meta de ganho no ponto nominal pode perder margem em um extremo de temperatura ou de alimentação. Avaliar a mesma geometria em múltiplos pontos ajuda a detectar compromissos entre especificações e condições de operação.",
+          "limits": "O ganho de tempo é específico da comparação e dos circuitos reportados. A aprovação nos pontos PVT testados ainda precisa ser complementada por análise estatística de variações locais para estimar rendimento.",
+          "reading": "Leia o método e as tabelas de resultados depois do CRAFT. Compare o que cada estudo chama de sucesso e acompanhe separadamente o tempo de execução, o número de simulações e as condições verificadas."
+        }
+      ]
+    }
+  ]
+}

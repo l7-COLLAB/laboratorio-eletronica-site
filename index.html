@@ -34,7 +34,8 @@
   <script defer src="pratica-estruturada.js?v=20261115"></script>
   <script defer src="trilha.js?v=20261120-1"></script>
   <script defer src="plataforma.js?v=20261120-1"></script>
-  <link rel="stylesheet" href="plataforma.css?v=20261115">
+  <script defer src="pesquisas.js?v=20261121"></script>
+  <link rel="stylesheet" href="plataforma.css?v=20261121">
   <script defer src="calculadora.js?v=20261120-1"></script>
 </head>
 <body>
@@ -50,6 +51,7 @@
         <a class="button" href="#revisao">Revisão</a>
         <a class="button" href="#projetos">Projetos</a>
         <a class="button" href="#biblioteca">Biblioteca</a>
+        <a class="button" href="#pesquisas">Pesquisas</a>
         <a class="button" href="#habilidades">Meu progresso</a>
         <a class="button" href="#grade">Grade</a>
         <a class="button" href="#anotacoes">Anotações</a>
@@ -67,9 +69,21 @@
       <p id="home-objetivo"></p><p id="home-percentual"></p><progress id="home-barra" max="24" value="0" aria-label="Etapas concluídas"></progress>
       <button id="home-continuar" class="button primary" type="button">Continuar estudando</button></div>
       <div class="home-summary"><section><h2>Seu ritmo</h2><p id="home-meta"></p><a href="#trilha" class="button">Ajustar meta diária</a><p id="home-revisoes"></p><a href="#revisao">Abrir revisões</a></section>
-      <section><h2>Reforço recomendado</h2><ul id="home-reforco"></ul><a href="#habilidades">Ver minhas habilidades</a></section></div>
+      <section><h2>Reforço recomendado</h2><ul id="home-reforco"></ul><a href="#habilidades">Ver minhas habilidades</a></section>
+      <section><h2>Pesquisas da semana</h2><p>Avanços em microeletrônica, semicondutores e projeto de circuitos integrados.</p><a class="button" href="#pesquisas">Ler o boletim</a></section></div>
     </section>
     <section id="biblioteca" data-view aria-labelledby="biblioteca-titulo" hidden><h1 id="biblioteca-titulo">Biblioteca e ferramentas</h1><p>Materiais do nivelamento, organizados por unidade.</p><div id="biblioteca-lista"></div><div class="actions"><a class="button" href="#anotacoes">Anotações</a><a class="button" href="#calculadora">Calculadora científica</a><a class="button" href="#projetos">Projetos práticos</a></div></section>
+    <section id="pesquisas" class="research" data-view aria-labelledby="pesquisas-titulo" hidden>
+      <h1 id="pesquisas-titulo">Pesquisas da semana</h1>
+      <p>Avanços em microeletrônica, semicondutores e projeto de circuitos integrados, com leituras orientadas para aprofundar seus estudos.</p>
+      <div id="pesquisas-arquivo" class="research-archive" hidden>
+        <label for="pesquisas-edicao">Arquivo de edições</label>
+        <select id="pesquisas-edicao" aria-controls="pesquisas-conteudo"></select>
+      </div>
+      <p id="pesquisas-status" role="status"></p>
+      <button id="pesquisas-tentar" class="button" type="button" hidden>Tentar novamente</button>
+      <div id="pesquisas-conteudo" class="research-edition"></div>
+    </section>
     <section id="habilidades" data-view aria-labelledby="habilidades-titulo" hidden><h1 id="habilidades-titulo">Meu progresso</h1><p>Conclusão e domínio são medidas diferentes. Os indicadores abaixo usam seus quizzes e revisões.</p><details class="import"><summary>Como os estados são calculados</summary><p>Não iniciado: sem resposta registrada. Em aprendizagem: rascunho ou tentativa. Precisa revisar: último quiz incompleto ou revisão vencida. Proficiente: quiz perfeito registrado. Dominado fica reservado a avaliações independentes futuras; revisões autodeclaradas não comprovam domínio.</p></details><div id="habilidades-lista"></div><h2>Histórico de tentativas</h2><p>Até 60 tentativas a partir desta versão. Os resultados anteriores permanecem preservados.</p><ol id="tentativas-lista" class="history-list"></ol></section>
     <section id="trilha" data-view aria-labelledby="trilha-titulo">
       <div style="margin-bottom: 1.25rem">
