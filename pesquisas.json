@@ -1,6 +1,56 @@
 {
   "editions": [
     {
+      "date": "2026-11-27",
+      "title": "Chiplets fotônicos, transistores de GaN e projeto digital em FPGA",
+      "period": "21 a 27 de novembro de 2026",
+      "summary": "Um protótipo fotônico combina 12 chiplets para avaliar candidatos em um problema de grafos. Um estudo de transistores de GaN prevê a tensão de ruptura por simulação. Um pré-print mede o tempo de inferência de um acelerador em FPGA e compara o uso de recursos lógicos.",
+      "studies": [
+        {
+          "date": "2026-11-25",
+          "status": "peer-reviewed",
+          "topic": "Fotônica integrada e integração heterogênea",
+          "title": "Scalable 3D hybrid integrated photonic computing chiplets",
+          "authors": "Hang Song, Chao-Qian Li, Yun-Long Nie, Yu-Xuan Fu, De-Hui Huang, Yi Xie, Yu-Lin Yu, Chao-Yang Zhang, Chun-Yan Jin, Yang Shu, Zhe-Han Li, Kuan Huang, Hao Tang e Xian-Min Jin",
+          "venue": "Nature Communications",
+          "identifier": "10.1038/s41467-026-79044-0",
+          "url": "https://www.nature.com/articles/s41467-026-79044-0",
+          "change": "Em um protótipo físico, oito chiplets moduladores de niobato de lítio em filme fino e quatro chiplets passivos de guias de onda 3D avaliaram 10 bilhões de candidatos por segundo para encontrar a menor cobertura de vértices de um grafo de 40 nós. A taxa reportada corresponde, pelo modelo dos autores, a 311,6 trilhões de adições escalares equivalentes por segundo.",
+          "importance": "Separar a modulação, que codifica os dados na luz, do roteamento por guias de onda permite otimizar cada função em um processo de fabricação próprio e usar a profundidade para distribuir os caminhos ópticos.",
+          "limits": "O grafo de 40 nós tinha 80 arestas predefinidas que podiam ser desativadas. A busca ainda percorre um espaço de candidatos que pode crescer exponencialmente. A taxa de adições equivalentes descreve a avaliação de candidatos. O tempo de solução completo inclui controle eletrônico e leitura, e a comparação com soluções eletrônicas depende do problema e da estratégia de busca.",
+          "reading": "Comece pela Figura 1 para localizar os chiplets ativos e passivos. Passe à Figura 4 e ao fim de Results para acompanhar o controle eletrônico e conferir como os autores definem desempenho e consumo."
+        },
+        {
+          "date": "2026-11-26",
+          "status": "peer-reviewed",
+          "topic": "Dispositivos semicondutores de potência",
+          "title": "Particle swarm optimization based design optimization for enhanced breakdown voltage in GaN high electron mobility transistors",
+          "authors": "N. Mohankumar, Karan Deshmukh, Ammar Ghasletwala, Ojas Charjan, Arpita Mahakalkar, Amit Bhattacharyya, Girish Shankar Mishra e Nitin Rakesh",
+          "venue": "Scientific Reports",
+          "identifier": "10.1038/s41598-026-81323-1",
+          "url": "https://www.nature.com/articles/s41598-026-81323-1",
+          "change": "Os autores usaram 900 simulações físicas de dispositivo (TCAD) para treinar modelos de regressão e aplicaram otimização por enxame de partículas em um transistor de alta mobilidade eletrônica (HEMT) de nitreto de gálio. O projeto otimizado tem valores reportados de 620 V de ruptura, 720 mA/mm de corrente de dreno e 340 mS/mm de transcondutância.",
+          "importance": "A tensão de ruptura indica o limite antes da perda de bloqueio sob as condições do modelo. A transcondutância mede quanto a corrente de dreno varia quando se altera a tensão de porta. As grandezas em mA/mm e mS/mm são normalizadas pela largura do dispositivo.",
+          "limits": "A evidência para o projeto otimizado vem de simulação e regressão. Os 620 V ainda precisam de validação em um dispositivo fabricado. Os valores também dependem das hipóteses do modelo e da faixa de geometrias simuladas.",
+          "reading": "Comece pelo resumo da revista. Identifique os dados que vêm das simulações TCAD, o papel do modelo de regressão e quais métricas o estudo reporta para a geometria otimizada."
+        },
+        {
+          "date": "2026-11-24",
+          "status": "preprint",
+          "topic": "Projeto digital e aceleração em FPGA",
+          "title": "OpenWoud: Vendor-Unlocked Scalable Adaptive Random Forest Accelerator",
+          "authors": "Ewout van Nimwegen, Elijah Seth Cishugi, Hendrik Folmer, Marco Ottavi e Kuan-Hsun Chen",
+          "venue": "arXiv",
+          "identifier": "arXiv:2611.32662v1",
+          "url": "https://arxiv.org/abs/2611.32662v1",
+          "change": "O acelerador para florestas aleatórias adaptativas usa aritmética de ponto fixo e escalonamento explícito para processar amostras individuais. Os testes em FPGA usaram clock de 100 MHz. Os relatórios de implementação indicam, em média, 52% das tabelas lógicas (LUTs) e 40% dos blocos de memória (BRAMs) usados pelo projeto FPGA de referência.",
+          "importance": "No ponto fixo, a posição da vírgula binária é definida no projeto. Ajustar a largura dos operandos ajuda a trocar precisão por menor uso de lógica e memória em um circuito reconfigurável.",
+          "limits": "O tempo de inferência do OpenWoud foi medido em hardware, incluindo transferências de dados. O tempo da referência em FPGA foi estimado com base em simulação e em hipóteses sobre a memória. Os resultados de latência e de utilização de recursos dependem da plataforma e dos conjuntos de dados.",
+          "reading": "Comece pela Figura 2 e pela seção III-B para entender o fluxo de dados e a aritmética. Compare as Tabelas III e IV para ver a ocupação de recursos. Leia a seção V-D antes de interpretar os tempos da Tabela V."
+        }
+      ]
+    },
+    {
       "date": "2026-11-20",
       "title": "Do transistor ao projeto analógico",
       "period": "16 a 20 de novembro de 2026",
