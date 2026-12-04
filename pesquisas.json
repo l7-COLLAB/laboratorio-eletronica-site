@@ -1,6 +1,56 @@
 {
   "editions": [
     {
+      "date": "2026-12-04",
+      "title": "Integração heterogênea, ASICs sensores e CFETs de baixo ruído",
+      "period": "28 de novembro a 4 de dezembro de 2026",
+      "summary": "Três artigos revisados por pares mostram avanços em plataformas fotônicas III–V/SiN fabricáveis em wafer, integração de sensores e condicionamento de sinais em um ASIC CMOS miniaturizado, e modelagem de transistores CFET empilhados. A evidência varia de medições em dispositivos fabricados e estudo de viabilidade em pessoas a simulação TCAD; essa distinção é central para interpretar a maturidade de cada resultado.",
+      "studies": [
+        {
+          "date": "2026-12-02",
+          "status": "peer-reviewed",
+          "topic": "Fotônica integrada e integração heterogênea",
+          "title": "Wafer-scale III–V-on-silicon nitride quantum photonic platform",
+          "authors": "Lillian Thiel, Boqiang Shen, Jasper R. Venneberg, Melissa A. Guidry, Nic Arnaud, Adam Slater, Lucas Wang, Xuefeng Li, Joshua E. Castro, Yiming Pang, Max Meunier, Sahil D. Patel, Yang Shen, Theodore Morin, Igor Kudelin, Bowen Song, Kaustubh Asawa, John E. Bowers, Kerry Vahala, Nergis Mavalvala, Xinghui Yin, Steven M. Bowers, Minh A. Tran, Tin Komljenovic e Galan Moody",
+          "venue": "Nature, volume 660, páginas 78–84; versão de registro publicada em 2 de dezembro de 2026",
+          "identifier": "10.1038/s41586-026-11355-0",
+          "url": "https://doi.org/10.1038/s41586-026-11355-0",
+          "change": "Demonstra uma plataforma fotônica híbrida em escala de wafer que liga materiais III–V ativos a circuitos passivos de nitreto de silício fabricados em foundry. Os autores reportam guias SiN de 200–300 nm com perdas abaixo de 1 dB/m, acoplamento entre camadas inferior a 25 mdB, ressonadores InGaP com Q acima de 10⁶ e fotodetectores InP integrados com eficiência quântica próxima de 99% e receptor de 3 GHz no resumo do artigo. O trabalho inclui lasers, detectores, divisores, cruzamentos e interferômetros ajustáveis.",
+          "importance": "O SiN oferece baixa perda óptica e compatibilidade com processos de fabricação maduros, mas não fornece sozinho ganho óptico e forte não linearidade. Os materiais III–V complementam essas funções. A integração heterogênea permite combinar fontes, processamento não linear, roteamento e detecção numa mesma plataforma fotônica, reduzindo interfaces e dependência de componentes discretos.",
+          "limits": "É uma demonstração de plataforma e de componentes, não ainda um transceptor quântico completo com todas as funções co-integradas. A transferência para produção em volume e a confiabilidade de longo prazo permanecem como etapas futuras. Atenção às unidades: mdB é milidecibel; Q é o fator de qualidade do ressonador, não uma eficiência.",
+          "reading": "Prioridade máxima: Figura 1 para compreender o fluxo de fabricação e as camadas; Figura 3 para os componentes ativos III–V; Figura 4 para fotodetectores, eficiência quântica, ruído e largura de banda. Depois leia a seção Discussion para separar os componentes demonstrados da arquitetura completa proposta."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "peer-reviewed",
+          "topic": "Projeto de ASIC CMOS e instrumentação biomédica",
+          "title": "A fully integrated semiconductor platform for continuous multimodal health monitoring",
+          "authors": "Muhammad Mujeeb-U-Rahman, Meisam Honarvar Nazari, Mehmet Sencan, Abdullah Muhammad Ashfaq Nadir, John Heithaus, Alan Marcus e Bill Van Antwerp",
+          "venue": "Scientific Reports, artigo em publicação antecipada",
+          "identifier": "10.1038/s41598-026-78916-1",
+          "url": "https://doi.org/10.1038/s41598-026-78916-1",
+          "change": "O trabalho integra sensores eletroquímicos, potenciostatos, sensor de temperatura, conversão analógico-digital, multiplexação e comunicação digital em um ASIC CMOS com volume inferior a 1 mm³. O circuito foi incorporado a um filamento flexível subcutâneo e envia dados por dois fios a um transmissor externo. A plataforma foi avaliada in vitro e em estudo de viabilidade de um dia com nove participantes; após calibração de um ponto, o monitor apresentou MARD de 8%, com 91% das leituras pareadas na zona A da grade de Clarke.",
+          "importance": "O resultado é um exemplo concreto de co-projeto de circuitos analógicos e digitais: a interface eletroquímica e seu condicionamento precisam coexistir com ADC, multiplexação, temperatura e telemetria sob restrições severas de área, potência, encapsulamento e ruído. A integração reduz componentes discretos e o volume do sistema.",
+          "limits": "O estudo em humanos é inicial, curto e inclui apenas nove participantes. MARD depende do protocolo de calibração e da referência usada; não equivale, isoladamente, a comprovação clínica ampla. A aplicação é biomédica, mas o avanço relevante aqui é a arquitetura do ASIC e sua integração com sensores.",
+          "reading": "Comece pelo resumo para mapear os blocos integrados. Em seguida, leia a seção de arquitetura do ASIC e observe o diagrama de blocos e o caminho do sinal do sensor até a transmissão. Termine pelas tabelas e figuras do estudo clínico para distinguir desempenho eletrônico de validação clínica."
+        },
+        {
+          "date": "2026-12-02",
+          "status": "peer-reviewed",
+          "topic": "CFET, isolamento dielétrico e ruído em dispositivos",
+          "title": "Low-noise design and analysis of buried-oxide complementary field-effect transistors for nanoscale applications",
+          "authors": "M. S. Harshita, Mohankumar N, T. Kanthimathi, K. Subha Sharmini, Venkata Sai Dheeraj Polamada, Godfrey D e colaboradores, incluindo Godwinraj D",
+          "venue": "Discover Applied Sciences, artigo aceito e publicado antecipadamente",
+          "identifier": "10.1007/s42452-026-10040-1",
+          "url": "https://doi.org/10.1007/s42452-026-10040-1",
+          "change": "O estudo compara por simulação TCAD dispositivos de uma arquitetura CFET empilhada, com nMOS SOI FinFET inferior e pMOS GAA nanosheet superior, avaliando uma camada de óxido enterrado de 50 nm como isolamento intermediário. Reporta correntes ON por largura de 102,7 e 106,0 µA/µm no nMOS sem e com óxido; no pMOS, 519,8 e 522,1 µA/µm. A análise também calcula ruído do pMOS a 10 GHz.",
+          "importance": "CFETs empilham verticalmente os transistores n e p, buscando elevar a densidade de corrente por área sem ampliar a pegada do circuito. A proximidade entre camadas pode introduzir capacitância parasita, acoplamento eletrostático e caminhos de fuga. O isolamento dielétrico é uma variável importante no compromisso entre densidade, desempenho e ruído.",
+          "limits": "A ressalva dos próprios autores é decisiva: cada camada foi simulada como dispositivo isolado, portanto o acoplamento entre os dois níveis não entra nos resultados apresentados. O benefício de isolamento entre camadas ainda precisa de simulação acoplada dos dois dispositivos e de validação experimental. Não é uma demonstração de chip fabricado.",
+          "reading": "Leia primeiro o resumo e a descrição da estrutura na seção de métodos. Depois compare os resultados DC do nMOS e pMOS e a análise de ruído em 10 GHz. Dê atenção à limitação explicitada no último parágrafo do resumo: ela define o próximo experimento computacional necessário."
+        }
+      ]
+    },
+    {
       "date": "2026-11-27",
       "title": "Chiplets fotônicos, transistores de GaN e projeto digital em FPGA",
       "period": "21 a 27 de novembro de 2026",
