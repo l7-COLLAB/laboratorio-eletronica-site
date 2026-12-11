@@ -1,6 +1,56 @@
 {
   "editions": [
     {
+      "date": "2026-12-11",
+      "title": "Interfaces fotônicas atômicas, lógica unipolar e TFTs ferroelétricos",
+      "period": "5 a 11 de dezembro de 2026",
+      "summary": "Três artigos recentes mostram avanços em circuitos fotônicos de nitreto de silício com referência atômica de rubídio, co-otimização entre dispositivos e topologias lógicas unipolares, e programação não volátil de TFTs de óxido por porta ferroelétrica. Dois trabalhos incluem demonstrações em dispositivos fabricados; o terceiro é uma análise TCAD calibrada. Não foram incluídos pré-prints recentes com evidência e identificação bibliográfica suficientemente fortes nesta seleção.",
+      "studies": [
+        {
+          "date": "2026-12-10",
+          "status": "peer-reviewed",
+          "topic": "Fotônica integrada e metrologia de frequência",
+          "title": "A native atomic-photonic interface in silicon nitride circuits",
+          "authors": "Peng Liu, Mingxiao Li, Jinhao Ge, Wei Zhang, Qing-Xin Ji, Shuman Sun, Yiting Wang, Yi-Fei Zhang, Andrey B. Matsko, John E. Bowers e Kerry J. Vahala",
+          "venue": "Nature Communications, artigo em publicação antecipada; aceito em 4 de novembro de 2026",
+          "identifier": "10.1038/s41467-026-80153-z",
+          "url": "https://doi.org/10.1038/s41467-026-80153-z",
+          "change": "Demonstra uma interface atômico-fotônica monolítica em Si3N4. Um processo fotogalvânico de duplicação de frequência, sintonizável em banda larga, conecta a plataforma de fotônica no infravermelho próximo às transições visíveis do rubídio. Os autores estabilizam tanto um microcomb de Kerr quanto um ressonador de referência integrado, travando-os a uma transição atômica de Rb.",
+          "importance": "O Si3N4 é atraente para circuitos fotônicos por suas baixas perdas e compatibilidade com fabricação CMOS. A interface resolve parte do descompasso espectral entre componentes fotônicos no infravermelho próximo e referências atômicas visíveis. Isso aproxima padrões de frequência compactos e sistemas de metrologia integrados.",
+          "limits": "A demonstração usa uma transição atômica de referência e uma técnica específica de conversão; não significa que toda a cadeia de relógio ou sistema de metrologia esteja integrada num único chip. Desempenho de longo prazo, robustez ambiental e escalabilidade para múltiplas transições exigem avaliação adicional.",
+          "reading": "Prioridade máxima. Comece pelo esquema do chip e pelo mecanismo fotogalvânico de conversão. Depois acompanhe os resultados de travamento do microcomb e do ressonador à transição de rubídio. Separe a conversão de frequência óptica do controle eletrônico de estabilização."
+        },
+        {
+          "date": "2026-12-07",
+          "status": "peer-reviewed",
+          "topic": "Projeto lógico e co-otimização dispositivo-circuito",
+          "title": "Holistic device–circuit co-optimization for high-performance unipolar logic inverters",
+          "authors": "Kannan Udaya Mohanan, Nicolas Ledos, Joonhyung Park, Nicholas J. Dallaire, Halynne R. Lamontagne, Joseph G. Manion, Benoit Lessard e Chang-Hyun Kim",
+          "venue": "Journal of Physics D: Applied Physics, manuscrito aceito publicado online em 7 de dezembro de 2026",
+          "identifier": "10.1088/1361-6463/aecae3",
+          "url": "https://doi.org/10.1088/1361-6463/aecae3",
+          "change": "Os autores apresentam uma metodologia de co-otimização de transistores de filme fino p-tipo com topologias de inversores unipolares. Fabricaram três variantes de dispositivos e as integraram sistematicamente em oito topologias de inversor, comparando como as características elétricas dos transistores influenciam o desempenho lógico.",
+          "importance": "A lógica CMOS convencional depende de dispositivos n e p complementares. Materiais emergentes frequentemente oferecem transporte eficiente de apenas um tipo de portador. A co-otimização evita tratar o transistor isoladamente: a escolha do dispositivo, a carga e a topologia do inversor precisam ser avaliadas em conjunto para obter ganho, excursão de saída e consumo adequados.",
+          "limits": "O estudo concentra-se em inversores e variantes específicas de TFT p-tipo. A transferência para portas lógicas complexas, integração em larga escala, estabilidade operacional e comparação PPA com CMOS maduro ainda requerem validação. A versão disponível é manuscrito aceito, anterior à versão final de registro; a página editorial confirma revisão por pares single-anonymous e uma rodada de revisão.",
+          "reading": "Leia primeiro a motivação para lógica unipolar. Em seguida compare as três variantes de TFT e as oito topologias; procure como as curvas de transferência e as métricas de inversor orientam a seleção da combinação dispositivo-circuito. Use a seção de discussão para identificar os compromissos de implementação."
+        },
+        {
+          "date": "2026-12-07",
+          "status": "peer-reviewed",
+          "topic": "TFTs de óxido, memória não volátil e TCAD",
+          "title": "Ferroelectric back-gate programming of single- and dual-active-layer a-IGZO TFTs: architecture-independent coupling and an underlap-limited program range",
+          "authors": "Shashi Kant Dargar, Abha Dargar e Shilpi Birla",
+          "venue": "Semiconductor Science and Technology, volume 41, artigo 125003; publicado em 7 de dezembro de 2026",
+          "identifier": "10.1088/1361-6641/aec782",
+          "url": "https://doi.org/10.1088/1361-6641/aec782",
+          "change": "O estudo usa simulações TCAD bidimensionais de TFTs bottom-gate de a-IGZO com uma ou duas camadas ativas, calibradas contra medições publicadas. Avalia uma pilha de programação TiN/Hf0.5Zr0.5O2/Al2O3 na porta traseira. A janela de memória simulada para |Q| = 10^13 cm−2 é 9,62 V na arquitetura de camada única e 9,26 V na de camada dupla. A programação positiva satura quando as regiões de underlap passam a limitar o controle eletrostático.",
+          "importance": "A polarização remanescente do material ferroelétrico funciona como carga efetiva capaz de deslocar a tensão de limiar, permitindo programação não volátil. O resultado evidencia que a geometria do canal e as regiões não cobertas pela porta podem limitar a janela de programação tanto quanto a pilha de materiais.",
+          "limits": "A evidência deste trabalho é simulação TCAD, não demonstração de novos dispositivos fabricados. A calibração foi comparada a dados publicados: quatro das seis métricas ficaram dentro de 10% e todas dentro de 23%. Os resultados dependem dos parâmetros e das hipóteses do modelo; a janela simulada não deve ser interpretada como desempenho medido.",
+          "reading": "Comece pela seção de estrutura do dispositivo e pela descrição da pilha ferroelétrica. Depois examine as curvas de deslocamento de tensão de limiar em função da carga de polarização e compare SAL e DAL. Finalize com a análise das regiões underlap e da densidade de armadilhas. Os decks, parâmetros e scripts estão depositados no Mendeley Data, DOI 10.17632/xy8496955g.3."
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "title": "Integração heterogênea, ASICs sensores e CFETs de baixo ruído",
       "period": "28 de novembro a 4 de dezembro de 2026",
