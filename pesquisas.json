@@ -1,6 +1,56 @@
 {
   "editions": [
     {
+      "date": "2026-12-18",
+      "title": "Fabricação 2D automatizada, Ising CMOS multicore e layout analógico robusto",
+      "period": "12 a 18 de dezembro de 2026",
+      "summary": "Duas demonstrações físicas avançam a fabricação de circuitos com semicondutores bidimensionais e o processamento de problemas de otimização em CMOS. Um pré-print mostra que layouts analógicos aprovados em condições nominais podem falhar quando o descasamento entre dispositivos é incluído.",
+      "studies": [
+        {
+          "date": "2026-12-17",
+          "status": "peer-reviewed",
+          "topic": "Semicondutores bidimensionais e fabricação",
+          "title": "An automated robotic platform for wafer-scale two-dimensional material integration",
+          "authors": "Dingli Guo, Bei Zhao, Zheng Gong, Guiming He, Tiancheng Gu, Chongyang Hou, Siyu Liu, Yuanhu Sun, Huiyan Guan, Limin Fan, Jiacheng Zhou, Bingbing Zhang, Qiang Fu, Peiyu Zeng, Kaiyang Liu, Ke Yang, Hanwen Wang, Ming Yang, Dongyang Wan, Xingjian Liu, Zheng Han, Zhenhua Ni e Junpeng Lu",
+          "venue": "Nature Electronics",
+          "identifier": "10.1038/s41928-026-01747-5",
+          "url": "https://www.nature.com/articles/s41928-026-01747-5",
+          "change": "A equipe automatizou a transferência seca de semicondutores bidimensionais com braço robótico, uma camada interfacial de álcool polivinílico e ácido cítrico e realimentação de força com resolução de 0,1 mN. A demonstração fabricou 720 dispositivos de MoS₂ com rendimento superior a 95%, mediu 300 dispositivos de WSe₂ e integrou matrizes lógicas CMOS bidimensionais. Os inversores alcançaram ganho de tensão de até 134, e 89% das unidades operaram abaixo de 10 pW.",
+          "importance": "A transferência entre o substrato de crescimento e a lâmina de destino é uma etapa crítica para integrar materiais 2D sem rasgos, bolhas ou interfaces ásperas. Mobilidade, expressa em cm² por volt-segundo, mede a resposta média dos portadores a um campo elétrico. Picowatt é 10⁻¹² W. Ganho de tensão 134 significa que, perto do ponto de comutação, uma pequena variação na entrada produziu uma variação de saída até 134 vezes maior nas condições medidas.",
+          "limits": "A evidência vem de fabricação e medições elétricas dos dispositivos e circuitos demonstrados. O rendimento reportado não equivale ao rendimento de uma linha industrial completa. Escalonamento para produção exige confirmar alinhamento entre camadas, contaminação, confiabilidade ao longo do tempo, variação entre lotes e compatibilidade com outras etapas de processo.",
+          "reading": "Comece pela Figura 1 para entender a sequência robótica. Use a Figura 4 para avaliar uniformidade e parâmetros dos transistores e a Figura 5 para ligar esses dispositivos ao ganho, às portas NOR/NAND e à potência estática dos circuitos."
+        },
+        {
+          "date": "2026-12-17",
+          "status": "peer-reviewed",
+          "topic": "Circuitos CMOS para otimização",
+          "title": "A five-core CMOS-based Ising computing chip",
+          "authors": "Chris H. Kim, Peter Kreye, Ahmet Efe, Ruihong Yin, Chaohui Li, Abhimanyu Kumar, Tahmida Islam, Ziqing Zeng, Nafisa Sadaf Prova, Alex Vanasse, Xunqi Li, Jacob Xing, Zehuan Wang, Zheng Xue, Hüsrev Cılasun, William Moy, Hao Lo, Sachin S. Sapatnekar e Ulya R. Karpuzcu",
+          "venue": "Nature Electronics",
+          "identifier": "10.1038/s41928-026-01744-8",
+          "url": "https://www.nature.com/articles/s41928-026-01744-8",
+          "change": "O chip COBIFIVE reúne cinco núcleos Ising CMOS totalmente conectados para problemas de 45 spins e foi fabricado por uma foundry. Cada núcleo consumiu 0,024 W, ou 24 mW, e resolveu os problemas testados em cerca de 0,3 ms, incluindo programação e leitura. Quatro chips foram montados em uma placa PCIe, totalizando 20 núcleos, e um compilador distribuiu instâncias entre eles.",
+          "importance": "Uma máquina de Ising representa variáveis binárias como spins e tenta minimizar uma função de energia que codifica o problema. Osciladores CMOS acoplados realizam parte dessa busca pela própria dinâmica física. Milissegundo é 10⁻³ s e miliwatt é 10⁻³ W. A integração de vários núcleos aproxima esse tipo de acelerador de cargas maiores e permite executar buscas em paralelo.",
+          "limits": "A evidência inclui silício fabricado, placa PCIe e medições do sistema. O método é heurístico e não garante encontrar o ótimo em toda execução. A probabilidade de sucesso depende da densidade e precisão do problema, da tensão e da temperatura. Ganhos de paralelismo também dependem do compilador, da decomposição e do custo de programação e comunicação.",
+          "reading": "Comece pelas Figuras 1 e 3 para separar núcleo analógico, refinamento digital, FPGA e placa PCIe. Depois leia a Figura 4 para as medições por núcleo e a Figura 5 para verificar o ganho obtido com vários chips em problemas 3-SAT."
+        },
+        {
+          "date": "2026-12-15",
+          "status": "preprint",
+          "topic": "Layout analógico e verificação física",
+          "title": "AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout",
+          "authors": "Tianrun Gou, Qingyao Yang, Vincent Xu, Charles Chen, Kevin Li, Bei Yu, Ngai Wong e Elvis Zhang",
+          "venue": "arXiv",
+          "identifier": "arXiv:2612.24915v1",
+          "url": "https://arxiv.org/abs/2612.24915v1",
+          "change": "O benchmark avalia agentes de layout em 18 circuitos analógicos e mistos SKY130 com pontuação gradual de DRC e LVS e simulação pós-layout sensível a descasamento. Em 216 tentativas de quatro agentes, 77 layouts passaram nos testes sem descasamento, mas apenas 39 continuaram aprovados quando as variações foram incluídas. Em controles de conectividade, 213 de 216 reconexões de porta elevaram a pontuação mesmo quando ainda restavam conexões abertas.",
+          "importance": "DRC verifica regras geométricas do processo, enquanto LVS compara as conexões extraídas do layout com o esquema. Descasamento é a diferença entre dispositivos nominalmente iguais causada por variações locais e gradientes espaciais. A avaliação mostra que aprovação nominal e verificação binária escondem tanto progresso parcial quanto falhas elétricas provocadas pela posição dos dispositivos.",
+          "limits": "É um pré-print sem revisão por pares confirmada. A evidência vem de verificação computacional e simulações pós-layout, sem fabricação. O modelo omite ruído de substrato e alimentação. As estimativas de rendimento exigiriam modelos calibrados no processo e mais amostras, e ainda não foi demonstrado que a pontuação gradual melhora o treinamento de agentes.",
+          "reading": "Comece pelas seções 4.1 e 4.2 para distinguir DRC, LVS e simulação com descasamento. Leia a Tabela 2 para os resultados por agente, a Tabela 4 para o efeito das variações e a Figura 2 para observar como gradientes espaciais alteram um layout nominalmente aprovado."
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "title": "Interfaces fotônicas atômicas, lógica unipolar e TFTs ferroelétricos",
       "period": "5 a 11 de dezembro de 2026",
