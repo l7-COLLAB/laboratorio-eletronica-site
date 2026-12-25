@@ -1,6 +1,56 @@
 {
   "editions": [
     {
+      "date": "2026-12-25",
+      "title": "Computação memristiva, lasers integrados e reprodução de projetos de circuitos",
+      "period": "19 a 25 de dezembro de 2026",
+      "summary": "Um chip memristivo aprende e planeja no próprio hardware. Um circuito fotônico integra a referência de frequência de dois tipos de laser. Um pré-print demonstra kits de processo sintéticos para compartilhar projetos analógicos e digitais.",
+      "studies": [
+        {
+          "date": "2026-12-23",
+          "status": "peer-reviewed",
+          "topic": "Computação em memória",
+          "title": "On-chip training and planning with cognitive maps on a memristive chip",
+          "authors": "Tong Wang, Wenhao Song, Yukun Yang e colaboradores",
+          "venue": "Nature",
+          "identifier": "10.1038/s41586-026-11456-w",
+          "url": "https://www.nature.com/articles/s41586-026-11456-w",
+          "change": "Um sistema em chip com memristores executou treinamento e planejamento no próprio hardware. A demonstração incluiu grafos, Torre de Hanói e labirintos. Na multiplicação vetor–matriz, a unidade neural foi 25 vezes mais rápida que a CPU do mesmo chip.",
+          "importance": "A condutância programável dos memristores representa pesos de uma matriz. A multiplicação na própria matriz reduz a necessidade de transportar esses pesos para uma unidade separada. O mapa cognitivo é uma representação das relações entre estados aprendida a partir das transições observadas.",
+          "limits": "A evidência vem de demonstrações em hardware nas tarefas especificadas. O ganho de 25 vezes se refere à multiplicação vetor–matriz. A comparação de eficiência energética com GPU usa um valor de pico. Os ensaios delimitam a evidência a esses problemas e condições.",
+          "reading": "Comece pela Figura 2 para localizar memória e processamento. Passe às Figuras 3 e 4 para comparar as tarefas usadas na avaliação."
+        },
+        {
+          "date": "2026-12-23",
+          "status": "peer-reviewed",
+          "topic": "Circuitos fotônicos integrados",
+          "title": "Versatile photonic integration of modulation-free stabilized lasers",
+          "authors": "David A. S. Heim, Kaikai Liu, Kwangwoong Kim e colaboradores",
+          "venue": "Nature",
+          "identifier": "10.1038/s41586-026-11487-3",
+          "url": "https://www.nature.com/articles/s41586-026-11487-3",
+          "change": "Em chips de nitreto de silício fabricados em lâminas de 200 mm, os autores integraram a cavidade óptica e a referência de frequência. O laser ajustável encapsulado atingiu 6,6 Hz de largura de linha fundamental e 159,7 Hz de largura integral em 1.532 nm, com caracterização experimental de ruído de frequência.",
+          "importance": "A largura de linha, medida em hertz, descreve a dispersão espectral da emissão. A métrica fundamental reflete o piso de ruído branco de frequência. A integral incorpora contribuições de ruído em uma faixa mais ampla conforme o critério do artigo. Um interferômetro converte variações de frequência em um sinal de erro para a realimentação.",
+          "limits": "Fotodetectores e eletrônica de controle permaneceram fora do chip. O laser ajustável usou um amplificador óptico semicondutor acoplado. Os 6,6 Hz e 159,7 Hz se referem à configuração encapsulada no comprimento de onda informado.",
+          "reading": "Comece pelas Figuras 1 e 2 para localizar a referência e o circuito de realimentação. Leia a Figura 3 para comparar as curvas de ruído dos protótipos com e sem encapsulamento."
+        },
+        {
+          "date": "2026-12-23",
+          "status": "preprint",
+          "topic": "Projeto analógico e digital",
+          "title": "OpenPDK: Sharing Analog and Digital Circuit Designs in Commercial EDA Flows with an Open-Source PDK Development Kit",
+          "authors": "Zuochang Ye",
+          "venue": "arXiv",
+          "identifier": "arXiv:2612.38515v1",
+          "url": "https://arxiv.org/abs/2612.38515v1",
+          "change": "O OpenPDK gerou sete kits sintéticos. Na avaliação computacional, 14 layouts passaram por verificações de geometria e conectividade. A variante de 28 nm produziu 54 células padrão caracterizadas e sustentou o fluxo de um processador RV32I, da síntese à verificação física.",
+          "importance": "Um kit de projeto de processo (PDK) descreve modelos de transistores, camadas e regras geométricas para que as ferramentas consigam simular, desenhar e verificar o circuito. Uma definição compartilhável ajuda outro laboratório a repetir o fluxo com as mesmas hipóteses.",
+          "limits": "O pré-print apresenta simulação e verificação computacional. Os 28 nm rotulam uma variante sintética e os resultados demonstram a execução do fluxo com seus modelos e regras. A fabricação e a correspondência com um processo industrial específico ficam fora da validação.",
+          "reading": "Leia a seção 4 para entender o conteúdo do kit, a seção 8 para a validação analógica e a seção 9.3 para o fluxo digital até o layout."
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "title": "Fabricação 2D automatizada, Ising CMOS multicore e layout analógico robusto",
       "period": "12 a 18 de dezembro de 2026",
